@@ -845,7 +845,7 @@ def main():
         ##If we reached here after a MultiRelay shell interaction, we need to reset the terminal to its default.
         ##This is a bug in python readline when dealing with raw_input()..
         if ShellOpen:
-            os.system('stty sane')
+            subprocess.run(["stty", "sane"], shell=False)
         ##Then exit
         sys.exit("\rExiting...")
 
