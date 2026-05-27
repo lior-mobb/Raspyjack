@@ -380,7 +380,7 @@ class WiFiManager:
                 
                 profile['last_used'] = datetime.now().isoformat()
                 
-                with open(profile_file, 'w') as f:
+                with open(profile_file, 'w', encoding='utf-8') as f:
                     json.dump(profile, f, indent=2)
         except Exception as e:
             self.log(f"Error updating profile: {e}")
