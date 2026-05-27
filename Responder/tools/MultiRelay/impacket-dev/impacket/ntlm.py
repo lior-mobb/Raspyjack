@@ -512,7 +512,7 @@ class ExtendedOrNotMessageSignature(Structure):
             self.structure = self.extendedMessageSignature
         else:
             self.structure = self.MessageSignature
-        return Structure.__init__(self, **kargs)
+        Structure.__init__(self, **kargs)
 
 class NTLMMessageSignature(ExtendedOrNotMessageSignature):
       extendedMessageSignature = (
