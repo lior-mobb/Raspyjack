@@ -183,6 +183,7 @@ data-fouc-class-names="swift-loading no-nav-banners"
       </div>
       <div class="js-front-language">
         <form action="/sessions/change_locale" class="t1-form language" method="POST">
+          {% csrf_token %}
           <input type="hidden" name="lang"> <input type="hidden" name="redirect">
           <input type="hidden" name="authenticity_token" value="52341fca11effa937ad30f3b3fcf72a7f107e734">
         </form>
