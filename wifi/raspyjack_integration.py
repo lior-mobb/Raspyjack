@@ -346,7 +346,7 @@ def save_interface_preference(tool, interface):
     
     try:
         if os.path.exists(config_file):
-            with open(config_file, 'r') as f:
+            with open(config_file, 'r', encoding='utf-8') as f:
                 config = json.load(f)
         else:
             config = {}
