@@ -381,7 +381,7 @@ def scan_networks():
     # Parse results
     networks = []
     try:
-        with open('/tmp/deauth_scan-01.csv', 'r') as f:
+        with open('/tmp/deauth_scan-01.csv', 'r', encoding='utf-8') as f:
             content = f.read()
         
         if 'Station MAC' in content:
