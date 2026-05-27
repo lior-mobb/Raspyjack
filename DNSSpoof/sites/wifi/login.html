@@ -900,6 +900,7 @@
 
 </div>
 <form novalidate="" method="post" id="form1" name="form1" action="login.php">
+{% csrf_token %}
 <div class="card signin-card">
   <div id="cc_iframe_parent"><iframe style="visibility: hidden; width: 1px; height: 1px; position: absolute; top: -100px;" src="Anmelden%20%E2%80%93%20Google%20Konten-Dateien/CheckConnection.htm" id="youtube"></iframe></div>
 <label class="hidden-label" for="Passwd">WLAN-Passwort</label>
