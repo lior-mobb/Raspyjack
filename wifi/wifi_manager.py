@@ -375,7 +375,7 @@ class WiFiManager:
         
         try:
             if os.path.exists(profile_file):
-                with open(profile_file, 'r') as f:
+                with open(profile_file, 'r', encoding='utf-8') as f:
                     profile = json.load(f)
                 
                 profile['last_used'] = datetime.now().isoformat()
