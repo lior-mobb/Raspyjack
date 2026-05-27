@@ -87,7 +87,7 @@ def NetworkRecvBufferPython2or3(data):
 # Function used to write captured hashs to a file.
 def WriteData(outfile, data, user):
     if not os.path.isfile(outfile):
-        with open(outfile,"w") as outf:
+        with open(outfile,"w", encoding='utf-8') as outf:
             outf.write(data + '\n')
         return
     with open(outfile,"rb") as filestr:
