@@ -488,7 +488,7 @@ def start_direct_python_attack():
         
         # Initialize attack log
         try:
-            with open(attack_log, 'w') as f:
+            with open(attack_log, 'w', encoding='utf-8') as f:
                 f.write(f"=== Aggressive Deauth Attack Log Started {time.strftime('%Y-%m-%d %H:%M:%S')} ===\n")
         except:
             pass
