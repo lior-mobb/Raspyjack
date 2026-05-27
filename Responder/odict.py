@@ -121,4 +121,5 @@ class OrderedDict(dict, DictMixin):
 
 if __name__ == '__main__':
     d = OrderedDict([('foo',2),('bar',3),('baz',4),('zot',5),('arrgh',6)])
-    assert [x for x in d] == ['foo', 'bar', 'baz', 'zot', 'arrgh']
+    if [x for x in d] != ['foo', 'bar', 'baz', 'zot', 'arrgh']:
+        raise AssertionError("Assertion failed: [x for x in d] == ['foo', 'bar', 'baz', 'zot', 'arrgh']")
