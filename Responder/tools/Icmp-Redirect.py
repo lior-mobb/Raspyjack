@@ -56,7 +56,7 @@ elif options.VictimIP is None:
 elif options.Interface is None:
     print("-I mandatory option is missing, please provide your network interface.\n")
     parser.print_help()
-    exit(-1)
+    sys.exit(-1)
 elif options.ToThisHost is None:
     print("-r mandatory option is missing, please provide a destination target.\n")
     parser.print_help()
