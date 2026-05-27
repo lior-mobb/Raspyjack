@@ -257,7 +257,7 @@ def FindLocalIP6(Iface, OURIP):
 def WriteData(outfile, data, user):
 	logging.info("[*] Captured Hash: %s" % data)
 	if not os.path.isfile(outfile):
-		with open(outfile,"w") as outf:
+		with open(outfile,"w", encoding='utf-8') as outf:
 			outf.write(data + '\n')
 		return
 	with open(outfile,"r") as filestr:
