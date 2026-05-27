@@ -431,7 +431,7 @@ def IsServiceOn(Host):
 
 def RunFinger(Host):
     if Filename != None:
-       with open(Filename) as fp:
+       with open(Filename, encoding='utf-8') as fp:
            Line = fp.read().splitlines()
            for Ln in Line:
                m = re.search("/", str(Ln))
