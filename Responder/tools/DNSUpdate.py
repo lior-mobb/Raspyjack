@@ -107,7 +107,7 @@ if args.action in ['ad', 'rm']:
         print("No record provided to be deleted")
 elif args.action == "an":
     if args.logfile:
-        with open(args.logfile) as infile:
+        with open(args.logfile, encoding='utf-8') as infile:
             for lline in infile:
                 templist = lline.split(":")
                 tempIP = templist[2].split( )[0]
