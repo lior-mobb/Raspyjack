@@ -805,11 +805,6 @@ class NDRArray(NDRCONSTRUCTEDTYPE):
             if isinstance(self, NDRUniConformantArray):
                 # First field points to a field with the amount of items
                 numItems = self.getArraySize()
-            elif isinstance(self, NDRUniConformantVaryingArray):
-                # In this case we have the MaximumCount but it could be different from the ActualCount.
-                # Let's make the unpack figure this out.
-                #self.fields['MaximumCount'] = self.getArraySize()
-                numItems = self[two[1]]
             else:
                 numItems = self[two[1]]
 
