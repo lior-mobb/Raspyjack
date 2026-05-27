@@ -475,7 +475,7 @@ def start_direct_python_attack():
         def log_attack(message):
             timestamp = time.strftime("%H:%M:%S")
             try:
-                with open(attack_log, 'a') as f:
+                with open(attack_log, 'a', encoding='utf-8') as f:
                     f.write(f"[{timestamp}] {message}\n")
                     f.flush()
                 log(message)  # Also log to main log
