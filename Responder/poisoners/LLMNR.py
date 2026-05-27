@@ -33,7 +33,7 @@ def Parse_LLMNR_Name(data):
 
 def IsICMPRedirectPlausible(IP):
 	dnsip = []
-	with open('/etc/resolv.conf', 'r') as file:
+	with open('/etc/resolv.conf', 'r', encoding='utf-8') as file:
 		for line in file:
 			ip = line.split()
 			if len(ip) < 2:
