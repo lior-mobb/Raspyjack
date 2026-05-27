@@ -93,7 +93,7 @@ options, args = parser.parse_args()
 if options.TARGET is None:
     print("\n-t Mandatory option is missing, please provide a target.\n")
     parser.print_help()
-    exit(-1)
+    sys.exit(-1)
 if options.UserToRelay is None:
     print("\n-u Mandatory option is missing, please provide a username to relay.\n")
     parser.print_help()
