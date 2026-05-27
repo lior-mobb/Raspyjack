@@ -60,7 +60,7 @@ elif options.Interface is None:
 elif options.ToThisHost is None:
     print("-r mandatory option is missing, please provide a destination target.\n")
     parser.print_help()
-    exit(-1)
+    sys.exit(-1)
 
 if options.AlternateGwAddr is None:
     AlternateGwAddr = options.OURIP
