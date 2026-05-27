@@ -192,7 +192,7 @@ class WiFiManager:
         try:
             for filename in os.listdir(self.profiles_dir):
                 if filename.endswith('.json'):
-                    with open(f"{self.profiles_dir}/{filename}", 'r') as f:
+                    with open(f"{self.profiles_dir}/{filename}", 'r', encoding='utf-8') as f:
                         profile = json.load(f)
                         profile['filename'] = filename
                         profiles.append(profile)
