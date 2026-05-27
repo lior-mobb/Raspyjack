@@ -440,7 +440,7 @@ def backup_routing_config():
             except:
                 pass
         
-        with open(backup_file, 'w') as f:
+        with open(backup_file, 'w', encoding='utf-8') as f:
             json.dump(backup_data, f, indent=2)
         
         print(f"Routing configuration backed up to {backup_file}")
