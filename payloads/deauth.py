@@ -731,7 +731,7 @@ signal.signal(signal.SIGTERM, signal_handler)  # Termination signal
 
 # Initialize log
 try:
-    with open(LOG_FILE, 'w') as f:
+    with open(LOG_FILE, 'w', encoding='utf-8') as f:
         f.write(f"=== WiFi Deauth Log Started {time.strftime('%Y-%m-%d %H:%M:%S')} ===\n")
         f.write(f"Using interface: {WIFI_INTERFACE}\n")
         f.write(f"WiFi integration: {WIFI_INTEGRATION}\n")
