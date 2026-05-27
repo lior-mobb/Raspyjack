@@ -539,7 +539,7 @@ def update_dns_for_interface(interface):
             for dns in dns_servers:
                 resolv_content += f"nameserver {dns}\n"
             
-            with open('/etc/resolv.conf', 'w') as f:
+            with open('/etc/resolv.conf', 'w', encoding='utf-8') as f:
                 f.write(resolv_content)
             
             print(f"✅ DNS updated with servers: {', '.join(dns_servers)}")
