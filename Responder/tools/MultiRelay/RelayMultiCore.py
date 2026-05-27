@@ -95,7 +95,7 @@ def WriteData(outfile, data, user):
             return False
         elif re.search(re.escape(b'$'), NetworkSendBufferPython2or3(user)):
             return False
-    with open(outfile,"a") as outf2:
+    with open(outfile,"a", encoding='utf-8') as outf2:
         outf2.write(data + '\n')
 
 #Function used to verify if a previous auth attempt was made.
