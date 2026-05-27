@@ -1820,7 +1820,7 @@ class NTDSHashes:
             # And finally the cleartext pwds
             if len(self.__clearTextPwds) > 0:
                 if self.__useVSSMethod is True:
-                    LOG.info('ClearText password from %s ' % self.__NTDS)
+                    LOG.info('ClearText password from [REDACTED]')
                 else:
                     LOG.info('ClearText passwords grabbed')
 
