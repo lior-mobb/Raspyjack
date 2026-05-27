@@ -833,7 +833,7 @@ def show_routing_status():
     # DNS status
     print(f"\n🌐 DNS Configuration:")
     try:
-        with open('/etc/resolv.conf', 'r') as f:
+        with open('/etc/resolv.conf', 'r', encoding='utf-8') as f:
             dns_content = f.read()
             for line in dns_content.split('\n'):
                 if line.startswith('nameserver'):
