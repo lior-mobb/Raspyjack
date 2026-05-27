@@ -733,7 +733,7 @@ def force_interface_as_default(interface):
         # STEP 7: Update DNS immediately  
         print(f"🌐 Step 7: Updating DNS...")
         try:
-            with open('/etc/resolv.conf', 'w') as f:
+            with open('/etc/resolv.conf', 'w', encoding='utf-8') as f:
                 f.write(f"# RaspyJack forced DNS for {interface} - {datetime.now()}\n")
                 f.write(f"nameserver {gateway}\n")
                 f.write("nameserver 8.8.8.8\n")
