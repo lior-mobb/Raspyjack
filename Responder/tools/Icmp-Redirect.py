@@ -52,7 +52,7 @@ elif options.OriginalGwAddr is None:
 elif options.VictimIP is None:
     print("-t mandatory option is missing, please provide a target.\n")
     parser.print_help()
-    exit(-1)
+    sys.exit(-1)
 elif options.Interface is None:
     print("-I mandatory option is missing, please provide your network interface.\n")
     parser.print_help()
