@@ -559,7 +559,7 @@ def restore_routing_from_backup():
         return False
     
     try:
-        with open(backup_file, 'r') as f:
+        with open(backup_file, 'r', encoding='utf-8') as f:
             backup_data = json.load(f)
         
         default_route = backup_data.get("default_route")
