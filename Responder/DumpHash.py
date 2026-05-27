@@ -17,7 +17,7 @@
 import sqlite3
 
 def DumpHashToFile(outfile, data):
-	with open(outfile,"w") as dump:
+	with open(outfile,"w", encoding='utf-8') as dump:
 		dump.write(data)
 
 def DbConnect():
