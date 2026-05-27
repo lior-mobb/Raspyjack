@@ -270,7 +270,7 @@ def WriteData(outfile, data, user):
 
 # Function used to write debug config and network info.
 def DumpConfig(outfile, data):
-	with open(outfile,"a") as dump:
+	with open(outfile,"a", encoding='utf-8') as dump:
 		dump.write(data + '\n')
 
 def StructPython2or3(endian,data):
