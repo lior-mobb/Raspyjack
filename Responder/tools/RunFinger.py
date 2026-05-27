@@ -39,7 +39,7 @@ options, args = parser.parse_args()
 if options.TARGET == None and options.Filename == None:
     print("\n-i Mandatory option is missing, please provide a target or target range.\n")
     parser.print_help()
-    exit(-1)
+    sys.exit(-1)
 
 Timeout = options.Timeout
 Host = options.TARGET
