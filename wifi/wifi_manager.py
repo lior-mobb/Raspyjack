@@ -176,7 +176,7 @@ class WiFiManager:
         profile_file = f"{self.profiles_dir}/{safe_name}.json"
         
         try:
-            with open(profile_file, 'w') as f:
+            with open(profile_file, 'w', encoding='utf-8') as f:
                 json.dump(profile, f, indent=2)
             
             self.log(f"Saved WiFi profile: {ssid}")
