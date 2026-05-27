@@ -54,7 +54,7 @@ def log(message):
     """Write message to log file."""
     timestamp = time.strftime("%H:%M:%S")
     try:
-        with open(LOG_FILE, 'a') as f:
+        with open(LOG_FILE, 'a', encoding='utf-8') as f:
             f.write(f"[{timestamp}] {message}\n")
             f.flush()
     except:
