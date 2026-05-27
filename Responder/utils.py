@@ -265,7 +265,7 @@ def WriteData(outfile, data, user):
 			return False
 		elif re.search(re.escape("$"), user):
 			return False
-	with open(outfile,"a") as outf2:
+	with open(outfile,"a", encoding='utf-8') as outf2:
 		outf2.write(data + '\n')
 
 # Function used to write debug config and network info.
