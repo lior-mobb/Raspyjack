@@ -260,7 +260,7 @@ def WriteData(outfile, data, user):
 		with open(outfile,"w", encoding='utf-8') as outf:
 			outf.write(data + '\n')
 		return
-	with open(outfile,"r") as filestr:
+	with open(outfile,"r", encoding='utf-8') as filestr:
 		if re.search(user.encode('hex'), filestr.read().encode('hex')):
 			return False
 		elif re.search(re.escape("$"), user):
