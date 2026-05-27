@@ -97,7 +97,7 @@ if options.TARGET is None:
 if options.UserToRelay is None:
     print("\n-u Mandatory option is missing, please provide a username to relay.\n")
     parser.print_help()
-    exit(-1)
+    sys.exit(-1)
 if options.ExtraPort is None:
     options.ExtraPort = 0
 
