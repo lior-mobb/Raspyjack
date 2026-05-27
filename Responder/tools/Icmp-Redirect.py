@@ -48,7 +48,7 @@ if options.OURIP is None:
 elif options.OriginalGwAddr is None:
     print("-g mandatory option is missing, please provide the original gateway address.\n")
     parser.print_help()
-    exit(-1)
+    sys.exit(-1)
 elif options.VictimIP is None:
     print("-t mandatory option is missing, please provide a target.\n")
     parser.print_help()
