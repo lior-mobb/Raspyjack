@@ -54,7 +54,8 @@ def uuidtup_to_bin(tup):
     return string_to_bin(tup[0]) + stringver_to_bin(tup[1])
 
 def bin_to_uuidtup(bin):
-    assert len(bin) == 20
+    if len(bin) != 20:
+        raise ValueError("bin must be exactly 20 bytes")
     uuidstr = bin_to_string(bin[:16])
     maj, min = unpack("<HH", bin[16:])
     return uuidstr, "%d.%d" % (maj, min)
