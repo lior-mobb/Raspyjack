@@ -959,7 +959,7 @@ def auto_connect_to_same_network(target_interface, source_interface="wlan0", lcd
         for profile_file in profile_files:
             try:
                 profile_path = os.path.join(profiles_dir, profile_file)
-                with open(profile_path, 'r') as f:
+                with open(profile_path, 'r', encoding='utf-8') as f:
                     profile = json.load(f)
                 
                 if profile.get('ssid') == current_ssid:
