@@ -44,7 +44,7 @@ options, args = parser.parse_args()
 if options.OURIP is None:
     print("-i mandatory option is missing.\n")
     parser.print_help()
-    exit(-1)
+    sys.exit(-1)
 elif options.OriginalGwAddr is None:
     print("-g mandatory option is missing, please provide the original gateway address.\n")
     parser.print_help()
