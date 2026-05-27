@@ -394,7 +394,7 @@ class WiFiManager:
         }
         
         try:
-            with open(self.current_profile_file, 'w') as f:
+            with open(self.current_profile_file, 'w', encoding='utf-8') as f:
                 json.dump(current, f, indent=2)
         except Exception as e:
             self.log(f"Error saving current connection: {e}")
