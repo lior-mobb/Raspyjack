@@ -16,6 +16,8 @@
 # along with this program.  If not, see <http://www.gnu.org/licenses/>.
 import optparse
 import ssl
+import sys
+
 try:
 	from SocketServer import TCPServer, UDPServer, ThreadingMixIn
 except:
@@ -53,7 +55,7 @@ if not os.geteuid() == 0:
 elif options.OURIP == None and IsOsX() == True:
     print("\n\033[1m\033[31mOSX detected, -i mandatory option is missing\033[0m\n")
     parser.print_help()
-    exit(-1)
+    sys.exit(-1)
 
 settings.init()
 settings.Config.populate(options)
