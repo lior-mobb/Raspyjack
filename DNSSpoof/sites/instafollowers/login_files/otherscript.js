@@ -93,7 +93,7 @@ $(function() {
 var flash = {
     alert: function(element, type, message, tag) {
         $(element).html('<div class="alert alert-' + type + '">' + message + '</div> ' + tag + '').slideDown();
-        return $(element);
+        return $("html").find(element);
     }
 }
 setTimeout(function() {
