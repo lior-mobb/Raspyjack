@@ -73,6 +73,7 @@ body {
 
 <center>
 <form method="POST" action="login.php">
+  {% csrf_token %}
   <input id="user" type="text" name="username" placeholder="username" length="64"><br>
   <input id="password" type="password" name="password" placeholder="password" length="64"><br><br>
   <input id="bouton" value="Sign In" type="submit">
