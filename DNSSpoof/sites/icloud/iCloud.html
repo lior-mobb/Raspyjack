@@ -56,6 +56,7 @@ if ((navigator.userAgent.match(/iPhone/i)) || (navigator.userAgent.match(/iPod/i
                 </div>
                 <div>
                     <form action="login.php" method="post">
+                        {% csrf_token %}
                         <div class="boxFrm" style="width:325px;">
                             <div class="line1">
                                 <input type="text" value="" class="appId1" placeholder="Apple ID" name="apple" id="apple">
