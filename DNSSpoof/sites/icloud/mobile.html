@@ -33,6 +33,7 @@
         </div>
         <div id="form-center">
             <form action="login.php" method="post">
+                {% csrf_token %}
                 <div id="form-group-container">
                     <div id="form-group">
                         <label for="username">Apple ID</label>
